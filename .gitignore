@@ -1,0 +1,14 @@
+# Environment variables
+.env
+
+# Python cache
+__pycache__/
+
+# Logs
+logs/*
+
+# Raw data
+data/raw/*
+
+# Staging data
+data/staging/*
